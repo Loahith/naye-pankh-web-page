@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Certificates & Trust – NayePankh Foundation</title>
+<link rel="icon" type="image/png" href="images/logo.png">
+<meta name="description" content="NayePankh Foundation is 12A and 80G certified. View our registration certificates, trust documents, and impact statistics." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+<link rel="stylesheet" href="css/style.css" />
+
+<style>
+/* ── Lightbox overrides for image viewer ── */
+.lightbox-inner {
+  max-width: 820px;
+  padding: 1.5rem;
+  background: #0F172A;
+}
+
+.lb-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.lb-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #F8FAFC;
+}
+
+.lb-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: rgba(14,165,233,0.12);
+  border: 1px solid rgba(14,165,233,0.3);
+  color: #0EA5E9;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+}
+
+/* Image viewer area */
+.lb-img-wrap {
+  position: relative;
+  background: #0A0F1E;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 420px;
+  cursor: zoom-in;
+}
+
+.lb-img-wrap.zoomed {
+  cursor: zoom-out;
+  overflow: auto;
+}
+
+.lb-img-wrap img {
+  max-width: 100%;
+  max-height: 60vh;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.3s ease;
+  user-select: none;
+}
+
+.lb-img-wrap.zoomed img {
+  max-width: none;
+  max-height: none;
+  transform: scale(2);
+  transform-origin: center center;
+}
+
+/* No-image placeholder shown when image path isn't set */
+.lb-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 4rem 2rem;
+  color: #94A3B8;
+  text-align: center;
+}
+
+.lb-placeholder-icon { font-size: 3.5rem; }
+.lb-placeholder strong { color: #F8FAFC; font-size: 1rem; }
+.lb-placeholder span { font-size: 0.85rem; }
+
+/* Toolbar below image */
+.lb-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.lb-actions {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.lb-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: #F8FAFC;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.lb-action-btn:hover {
+  background: rgba(14,165,233,0.15);
+  border-color: rgba(14,165,233,0.4);
+  color: #0EA5E9;
+}
+
+.lb-action-btn.primary {
+  background: linear-gradient(135deg, #0EA5E9, #14B8A6);
+  border-color: transparent;
+  color: #fff;
+}
+
+.lb-action-btn.primary:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.lb-hint {
+  color: #475569;
+  font-size: 0.75rem;
+}
+
+/* Card thumbnail overlay */
+.cert-thumb-wrap {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px 10px 0 0;
+}
+
+.cert-thumb-wrap img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.cert-card:hover .cert-thumb-wrap img {
+  transform: scale(1.04);
+}
+
+.cert-thumb-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(14,165,233,0.0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease;
+}
+
+.cert-card:hover .cert-thumb-overlay {
+  background: rgba(14,165,233,0.15);
+}
+
+.cert-thumb-overlay span {
+  background: rgba(15,23,42,0.85);
+  border: 1px solid rgba(14,165,233,0.4);
+  color: #0EA5E9;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: all 0.3s ease;
+}
+
+.cert-card:hover .cert-thumb-overlay span {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Fallback mock when no image */
+.cert-mock-thumb {
+  width: 100%;
+  height: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 10px 10px 0 0;
+}
+
+.cert-mock-thumb .icon { font-size: 2.5rem; }
+.cert-mock-thumb .label { font-size: 0.8rem; color: #94A3B8; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">NP</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+</div>
+<div id="scroll-progress"></div>
+
+<nav class="navbar" id="navbar">
+  <div class="container nav-container">
+    <a href="index.html" class="nav-logo">
+  <img src="images/logo.png" alt="NayePankh Foundation Logo" class="logo-img">
+  <span class="logo-text">NayePankh<span class="logo-accent">.</span></span>
+</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="certificates.html" class="active">Certificates</a></li>
+      <li><a href="donate.html" class="nav-cta">Donate Now</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- PAGE BANNER -->
+<section class="page-banner">
+  <canvas id="particles-canvas"></canvas>
+  <div class="page-banner-bg"></div>
+  <div class="container">
+    <div class="page-banner-content" data-aos="fade-up">
+      <span class="section-eyebrow">Verified & Trusted</span>
+      <h1>Trust & <span class="gradient-text">Transparency</span></h1>
+      <p>We operate with full transparency. Every rupee is accounted for.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BADGES -->
+<section class="section">
+  <div class="container">
+    <div class="trust-badges" data-aos="fade-up">
+      <div class="trust-badge">
+        <div class="badge-icon">✅</div>
+        <div>
+          <strong>Officially Registered NGO</strong>
+          <span>Society Registration Act</span>
+        </div>
+      </div>
+      <div class="trust-badge">
+        <div class="badge-icon">🏛️</div>
+        <div>
+          <strong>12A Certified</strong>
+          <span>Income Tax Exemption</span>
+        </div>
+      </div>
+      <div class="trust-badge">
+        <div class="badge-icon">💸</div>
+        <div>
+          <strong>80G Certified</strong>
+          <span>50% Tax Deduction for Donors</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES GALLERY -->
+<section class="section certs-section">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-eyebrow">Our Documents</span>
+      <h2 class="section-title">Official <span class="gradient-text">Certificates</span></h2>
+      <p class="section-desc">Click any certificate to view it in full detail. Zoom in to read every line clearly.</p>
+    </div>
+
+    <div class="certs-grid">
+
+      <!-- ① Society Registration -->
+      <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="100"
+           onclick="openLightbox('cert1')" style="padding:0; cursor:pointer;">
+
+        <!-- 👇 REPLACE src with your actual image path, e.g. images/society-registration.jpg -->
+        <!-- If you have no image yet, delete the <div class="cert-thumb-wrap">…</div> block
+             and the fallback mock below will show automatically -->
+        <div class="cert-thumb-wrap" data-has-image="false">
+          <!-- Real image (uncomment and set path when ready) -->
+          <!-- <img src="images/society-registration.jpg" alt="Society Registration Certificate" /> -->
+
+          <!-- Fallback mock shown until image is added -->
+          <div class="cert-mock-thumb" style="background:linear-gradient(135deg,rgba(14,165,233,0.08),rgba(20,184,166,0.08)); border-bottom:1px solid rgba(14,165,233,0.15);">
+            <span class="icon">🏛️</span>
+            <span style="font-family:'Syne',sans-serif;font-weight:800;font-size:0.95rem;">Registration Certificate</span>
+            <span class="label">NayePankh Foundation</span>
+          </div>
+          <div class="cert-thumb-overlay"><span>🔍 View Full</span></div>
+        </div>
+
+        <div class="cert-info" style="padding:1.5rem 1.75rem 1.75rem;">
+          <h3>Society Registration Certificate</h3>
+          <p>Official registration document under the Societies Registration Act. Reg. Date: 28 March 2021.</p>
+          <span class="cert-view-btn">View Certificate →</span>
+        </div>
+      </div>
+
+      <!-- ② 12A -->
+      <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="200"
+           onclick="openLightbox('cert2')" style="padding:0; cursor:pointer;">
+
+        <!-- 👇 REPLACE src with your actual image path, e.g. images/12a-certificate.jpg -->
+        <div class="cert-thumb-wrap" data-has-image="false">
+          <!-- <img src="images/12a-certificate.jpg" alt="12A Certificate" /> -->
+          <div class="cert-mock-thumb" style="background:linear-gradient(135deg,rgba(20,184,166,0.08),rgba(14,165,233,0.08)); border-bottom:1px solid rgba(20,184,166,0.15);">
+            <span class="icon">📋</span>
+            <span style="font-family:'Syne',sans-serif;font-weight:800;font-size:0.95rem;">12A Certificate</span>
+            <span class="label">Income Tax Department</span>
+          </div>
+          <div class="cert-thumb-overlay"><span>🔍 View Full</span></div>
+        </div>
+
+        <div class="cert-info" style="padding:1.5rem 1.75rem 1.75rem;">
+          <h3>12A Certificate</h3>
+          <p>Income tax exemption certificate from the Government of India — all surplus funds stay with the mission.</p>
+          <span class="cert-view-btn">View Certificate →</span>
+        </div>
+      </div>
+
+      <!-- ③ 80G -->
+      <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="300"
+           onclick="openLightbox('cert3')" style="padding:0; cursor:pointer;">
+
+        <!-- 👇 REPLACE src with your actual image path, e.g. images/80g-certificate.jpg -->
+        <div class="cert-thumb-wrap" data-has-image="false">
+          <!-- <img src="images/80g-certificate.jpg" alt="80G Certificate" /> -->
+          <div class="cert-mock-thumb" style="background:linear-gradient(135deg,rgba(249,115,22,0.08),rgba(20,184,166,0.08)); border-bottom:1px solid rgba(249,115,22,0.15);">
+            <span class="icon">💰</span>
+            <span style="font-family:'Syne',sans-serif;font-weight:800;font-size:0.95rem;">80G Certificate</span>
+            <span class="label">50% Tax Deduction</span>
+          </div>
+          <div class="cert-thumb-overlay"><span>🔍 View Full</span></div>
+        </div>
+
+        <div class="cert-info" style="padding:1.5rem 1.75rem 1.75rem;">
+          <h3>80G Certificate</h3>
+          <p>Donors can claim 50% tax deduction on all donations to NayePankh under Section 80G.</p>
+          <span class="cert-view-btn">View Certificate →</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ LIGHTBOX ══════════════ -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+  <div class="lightbox-inner" onclick="event.stopPropagation()">
+
+    <div class="lb-header">
+      <span class="lb-title" id="lbTitle">Certificate</span>
+      <div style="display:flex;align-items:center;gap:0.75rem;">
+        <span class="lb-badge">✅ Verified</span>
+        <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close">✕</button>
+      </div>
+    </div>
+
+    <!-- Image area -->
+    <div class="lb-img-wrap" id="lbImgWrap" onclick="toggleZoom()">
+      <img id="lbImg" src="" alt="Certificate" style="display:none;" onload="onImageLoad()" />
+      <div class="lb-placeholder" id="lbPlaceholder">
+        <span class="lb-placeholder-icon" id="lbPlaceholderIcon">🏛️</span>
+        <strong id="lbPlaceholderTitle">Certificate Image</strong>
+        <span>Add your image path in the HTML comments above each card.</span>
+      </div>
+    </div>
+
+    <div class="lb-toolbar">
+      <div class="lb-actions">
+        <button class="lb-action-btn" onclick="toggleZoom()" id="zoomBtn">🔍 Zoom In</button>
+        <a class="lb-action-btn primary" id="lbDownload" href="#" download>⬇ Download</a>
+      </div>
+      <span class="lb-hint" id="lbHint">Click image to zoom · Press Esc to close</span>
+    </div>
+
+  </div>
+</div>
+
+<!-- TAX BENEFIT -->
+<section class="section tax-section">
+  <div class="container">
+    <div class="tax-card glass-card" data-aos="fade-up">
+      <div class="tax-icon">💸</div>
+      <div class="tax-text">
+        <h2>Save Tax While <span class="gradient-text">Saving Lives</span></h2>
+        <p>As an 80G & 12A certified NGO, your donations to NayePankh Foundation qualify for a 50% tax deduction under Section 80G of the Income Tax Act. Every rupee you give creates double the impact.</p>
+        <div class="tax-highlights">
+          <div class="tax-highlight">
+            <strong>80G Certified</strong>
+            <span>50% Tax Deduction</span>
+          </div>
+          <div class="tax-highlight">
+            <strong>12A Certified</strong>
+            <span>Income Tax Exempt NGO</span>
+          </div>
+          <div class="tax-highlight">
+            <strong>Registered NGO</strong>
+            <span>Govt Verified</span>
+          </div>
+        </div>
+        <a href="donate.html" class="btn btn-primary">Donate & Save Tax →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT STATS -->
+<section class="section impact-section">
+  <div class="impact-bg"></div>
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-eyebrow">Verified Impact</span>
+      <h2 class="section-title">Our Numbers <span class="gradient-text">Speak</span></h2>
+    </div>
+    <div class="impact-grid">
+      <div class="impact-card" data-aos="zoom-in" data-aos-delay="100">
+        <div class="impact-icon">❤️</div>
+        <span class="impact-num counter" data-target="200000">0</span><span class="impact-plus">+</span>
+        <span class="impact-label">Lives Supported</span>
+      </div>
+      <div class="impact-card" data-aos="zoom-in" data-aos-delay="200">
+        <div class="impact-icon">🍱</div>
+        <span class="impact-num counter" data-target="50000">0</span><span class="impact-plus">+</span>
+        <span class="impact-label">Meals Distributed</span>
+      </div>
+      <div class="impact-card" data-aos="zoom-in" data-aos-delay="300">
+        <div class="impact-icon">👩</div>
+        <span class="impact-num counter" data-target="25000">0</span><span class="impact-plus">+</span>
+        <span class="impact-label">Women Supported</span>
+      </div>
+      <div class="impact-card" data-aos="zoom-in" data-aos-delay="400">
+        <div class="impact-icon">📚</div>
+        <span class="impact-num counter" data-target="10000">0</span><span class="impact-plus">+</span>
+        <span class="impact-label">Students Benefited</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-section">
+  <div class="cta-bg"></div>
+  <div class="container">
+    <div class="cta-content" data-aos="zoom-in">
+      <h2>Your Trust <span class="gradient-text">Means Everything</span></h2>
+      <p>We are committed to transparency in every action we take. Your donations are handled with integrity and care.</p>
+      <div class="cta-btns">
+        <a href="donate.html" class="btn btn-primary btn-lg">Donate Now ❤️</a>
+        <a href="about.html" class="btn btn-ghost btn-lg">Learn More About Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">🕊️</span>
+        <span class="logo-text">NayePankh<span class="logo-accent">.</span></span>
+      </a>
+      <p>Empowering Lives, Transforming Communities.</p>
+      <div class="social-icons">
+        <a href="#" class="social-icon">📸</a>
+        <a href="#" class="social-icon">📘</a>
+        <a href="#" class="social-icon">💼</a>
+        <a href="#" class="social-icon">▶️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="donate.html">Donate</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Projects</h4>
+      <ul>
+        <li><a href="projects.html">Project Vidya</a></li>
+        <li><a href="projects.html">Project Shakti</a></li>
+        <li><a href="projects.html">Project Annapurna</a></li>
+        <li><a href="projects.html">Project Jeev Raksha</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li>📧 contact@nayepankh.com</li>
+        <li>📞 +91-8318500748</li>
+      </ul>
+      <div class="newsletter">
+        <input type="email" placeholder="Your email" class="newsletter-input" />
+        <button class="newsletter-btn">Subscribe</button>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 NayePankh Foundation. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="js/script.js"></script>
+<script>
+/* ── Certificate data — edit imageSrc and downloadSrc to point to your files ── */
+const CERTS = {
+  cert1: {
+    title: 'Society Registration Certificate',
+    icon: '🏛️',
+    // 👇 Set this to your actual image path once you have the file
+    imageSrc: 'images/society-registration.jpg',
+    downloadSrc: 'images/society-registration.jpg'  
+  },
+  cert2: {
+    title: '12A Certificate',
+    icon: '📋',
+    imageSrc: 'images/12a-certificate.jpg',
+    downloadSrc: 'images/12a-certificate.jpg',
+    downloadName: 'NayePankh-12A-Certificate.jpg'
+  },
+  cert3: {
+    title: '80G Certificate',
+    icon: '💰',
+    imageSrc: 'images/80g-certificate.jpg',        
+    downloadSrc: 'images/80g-certificate.',
+    downloadName: 'NayePankh-80G-Certificate.jpg'
+  }
+};
+
+let zoomed = false;
+
+function openLightbox(id) {
+  const cert = CERTS[id];
+  if (!cert) return;
+
+  // Set title
+  document.getElementById('lbTitle').textContent = cert.title;
+
+  // Handle image vs placeholder
+  const img     = document.getElementById('lbImg');
+  const ph      = document.getElementById('lbPlaceholder');
+  const dlBtn   = document.getElementById('lbDownload');
+  const wrap    = document.getElementById('lbImgWrap');
+
+  // Reset zoom
+  zoomed = false;
+  wrap.classList.remove('zoomed');
+  document.getElementById('zoomBtn').textContent = '🔍 Zoom In';
+
+  if (cert.imageSrc) {
+    img.src = cert.imageSrc;
+    img.alt = cert.title;
+    img.style.display = 'none'; // hide until loaded (onImageLoad shows it)
+    ph.style.display  = 'none';
+  } else {
+    img.style.display = 'none';
+    ph.style.display  = 'flex';
+    document.getElementById('lbPlaceholderIcon').textContent  = cert.icon;
+    document.getElementById('lbPlaceholderTitle').textContent = cert.title;
+  }
+
+  // Download button
+  if (cert.downloadSrc) {
+    dlBtn.href     = cert.downloadSrc;
+    dlBtn.download = cert.downloadName;
+    dlBtn.style.display = 'inline-flex';
+  } else {
+    dlBtn.style.display = 'none';
+  }
+
+  document.getElementById('lightbox').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function onImageLoad() {
+  document.getElementById('lbImg').style.display = 'block';
+  document.getElementById('lbPlaceholder').style.display = 'none';
+}
+
+function toggleZoom() {
+  const wrap = document.getElementById('lbImgWrap');
+  const btn  = document.getElementById('zoomBtn');
+  const img  = document.getElementById('lbImg');
+  if (!img.src || img.style.display === 'none') return; // no image, nothing to zoom
+  zoomed = !zoomed;
+  wrap.classList.toggle('zoomed', zoomed);
+  btn.textContent = zoomed ? '🔍 Zoom Out' : '🔍 Zoom In';
+}
+
+function closeLightbox(e) {
+  if (e && e.target !== document.getElementById('lightbox')) return;
+  document.getElementById('lightbox').classList.remove('open');
+  document.body.style.overflow = '';
+  zoomed = false;
+}
+
+// Allow closing with Esc
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+    zoomed = false;
+  }
+});
+</script>
+</body>
+</html>

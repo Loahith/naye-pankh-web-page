@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Donate & Contact – NayePankh Foundation</title>
+<link rel="icon" type="image/png" href="images/logo.png">
+<meta name="description" content="Donate to NayePankh Foundation. Every rupee creates hope. 80G & 12A certified — claim 50% tax deduction." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">NP</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+</div>
+<div id="scroll-progress"></div>
+
+<nav class="navbar" id="navbar">
+  <div class="container nav-container">
+    <a href="index.html" class="nav-logo">
+  <img src="images/logo.png" alt="NayePankh Foundation Logo" class="logo-img">
+  <span class="logo-text">NayePankh<span class="logo-accent">.</span></span>
+</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="certificates.html">Certificates</a></li>
+      <li><a href="donate.html" class="nav-cta active">Donate Now</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<section class="page-banner donate-banner">
+  <canvas id="particles-canvas"></canvas>
+  <div class="page-banner-bg"></div>
+  <div class="container">
+    <div class="page-banner-content" data-aos="fade-up">
+      <span class="section-eyebrow">Make A Difference</span>
+      <h1>Your Small Contribution Can <span class="gradient-text">Change A Life</span></h1>
+      <p>Every Rupee Creates Hope • Your Kindness Builds Futures • Together We Can End Hunger</p>
+    </div>
+  </div>
+</section>
+
+<!-- DONATION CARDS -->
+<section class="section">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-eyebrow">Choose Your Impact</span>
+      <h2 class="section-title">How Your Money <span class="gradient-text">Helps</span></h2>
+    </div>
+    <div class="donation-cards-grid">
+      <div class="donation-preset-card" data-aos="fade-up" data-aos-delay="100" onclick="selectAmount(100)">
+        <div class="preset-amount">₹100</div>
+        <div class="preset-icon">🍱</div>
+        <h3>Feed a Person</h3>
+        <p>Provide a nutritious meal to someone in need for an entire day.</p>
+        <span class="preset-select-btn">Select →</span>
+      </div>
+      <div class="donation-preset-card" data-aos="fade-up" data-aos-delay="200" onclick="selectAmount(500)">
+        <div class="preset-amount">₹500</div>
+        <div class="preset-icon">📚</div>
+        <h3>Educational Supplies</h3>
+        <p>Fund notebooks, stationery, and school supplies for a child.</p>
+        <span class="preset-select-btn">Select →</span>
+      </div>
+      <div class="donation-preset-card featured-preset" data-aos="fade-up" data-aos-delay="300" onclick="selectAmount(1000)">
+        <div class="featured-tag">Most Popular</div>
+        <div class="preset-amount">₹1,000</div>
+        <div class="preset-icon">🌸</div>
+        <h3>Women Hygiene Kits</h3>
+        <p>Provide a complete hygiene kit to a woman in an underserved community.</p>
+        <span class="preset-select-btn">Select →</span>
+      </div>
+      <div class="donation-preset-card" data-aos="fade-up" data-aos-delay="400" onclick="selectAmount(5000)">
+        <div class="preset-amount">₹5,000</div>
+        <div class="preset-icon">🎓</div>
+        <h3>Sponsor a Child</h3>
+        <p>Fully sponsor a child's education, supplies, and school enrollment for a year.</p>
+        <span class="preset-select-btn">Select →</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DONATION FORM -->
+<section class="section donate-form-section">
+  <div class="container">
+    <div class="donate-form-wrapper">
+      <div class="donate-form-left" data-aos="fade-right">
+        <span class="section-eyebrow">Secure Donation</span>
+        <h2>Make Your <span class="gradient-text">Donation</span></h2>
+        <p>100% of your donation goes directly to our projects. No hidden charges.</p>
+        <div class="donate-trust-items">
+          <div class="trust-item">✅ 80G Certified — 50% Tax Deduction</div>
+          <div class="trust-item">🔒 Secure & Encrypted Payment</div>
+          <div class="trust-item">📋 Instant Donation Receipt</div>
+          <div class="trust-item">❤️ 100% Funds To Beneficiaries</div>
+        </div>
+      </div>
+      <div class="donate-form-card glass-card" data-aos="fade-left">
+        <div class="amount-selector">
+          <label>Select Amount (₹)</label>
+          <div class="amount-btns">
+            <button class="amount-btn" onclick="selectAmount(100)">₹100</button>
+            <button class="amount-btn" onclick="selectAmount(500)">₹500</button>
+            <button class="amount-btn active" onclick="selectAmount(1000)">₹1,000</button>
+            <button class="amount-btn" onclick="selectAmount(5000)">₹5,000</button>
+          </div>
+          <input type="number" id="donationAmount" class="form-input" placeholder="Or enter custom amount" value="1000" />
+        </div>
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" class="form-input" placeholder="Your full name" required />
+        </div>
+        <div class="form-group">
+          <label>Email Address *</label>
+          <input type="email" class="form-input" placeholder="your@email.com" required />
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" class="form-input" placeholder="+91 00000 00000" />
+        </div>
+        <div class="form-group">
+          <label>Message (Optional)</label>
+          <textarea class="form-input form-textarea" placeholder="A message of hope for the community..."></textarea>
+        </div>
+        <button class="btn btn-primary btn-full donate-submit-btn" onclick="handleDonate()">
+          <span id="donateButtonText">Donate ₹1,000 Now ❤️</span>
+        </button>
+        <p class="form-disclaimer">By donating, you agree to our terms. Receipts sent to your email.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TAX BENEFIT -->
+<section class="section">
+  <div class="container">
+    <div class="tax-strip" data-aos="fade-up">
+      <div class="tax-strip-icon">💰</div>
+      <div class="tax-strip-text">
+        <h3>Save Tax on Your Donation</h3>
+        <p>NayePankh Foundation is 80G & 12A certified. Donors receive 50% tax exemption on all donations. Get your certificate instantly after donating.</p>
+      </div>
+      <a href="certificates.html" class="btn btn-outline">View Certificates →</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="section contact-section">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-eyebrow">Get In Touch</span>
+      <h2 class="section-title">We'd Love to <span class="gradient-text">Hear From You</span></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info" data-aos="fade-right">
+        <div class="contact-card glass-card">
+          <div class="contact-item">
+            <span class="contact-icon-wrap">📧</span>
+            <div>
+              <strong>Email Us</strong>
+              <a href="mailto:contact@nayepankh.com">contact@nayepankh.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon-wrap">📞</span>
+            <div>
+              <strong>Call Us</strong>
+              <a href="tel:+918318500748">+91-8318500748</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon-wrap">📍</span>
+            <div>
+              <strong>Location</strong>
+              <span>India (Pan-India Operations)</span>
+            </div>
+          </div>
+        </div>
+        <div class="social-links-contact">
+          <h4>Follow Our Work</h4>
+          <div class="social-grid">
+            <a href="https://www.instagram.com/nayepankhfoundation" class="social-link-card">
+              <span>📸</span>
+              <strong>Instagram</strong>
+            </a>
+            <a href="https://facebook.com/nayepankhfoundation" class="social-link-card">
+              <span>📘</span>
+              <strong>Facebook</strong>
+            </a>
+            <a href="https://www.linkedin.com/company/nayepankh" class="social-link-card">
+              <span>💼</span>
+              <strong>LinkedIn</strong>
+            </a>
+            <a href="https://youtube.com/@nayepankhfoundation?si=4M8poZ49tcHpuqza" class="social-link-card">
+              <span>▶️</span>
+              <strong>YouTube</strong>
+            </a>
+          </div>
+        </div>
+        <!-- Map placeholder -->
+        <div class="map-placeholder glass-card">
+          <div class="map-inner">
+            <span class="map-pin">📍</span>
+            <strong>NayePankh Foundation</strong>
+            <span>India — Pan-India Operations</span>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-card glass-card" data-aos="fade-left">
+        <h3>Send Us A Message</h3>
+        <div class="form-group">
+          <label>Your Name *</label>
+          <input type="text" class="form-input" placeholder="Full name" required />
+        </div>
+        <div class="form-group">
+          <label>Email Address *</label>
+          <input type="email" class="form-input" placeholder="your@email.com" required />
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" class="form-input" placeholder="What's this about?" />
+        </div>
+        <div class="form-group">
+          <label>Message *</label>
+          <textarea class="form-input form-textarea" placeholder="Your message..." required></textarea>
+        </div>
+        <button class="btn btn-primary btn-full" onclick="handleContact()">Send Message →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUCCESS TOAST -->
+<div class="toast" id="toast"></div>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">🕊️</span>
+        <span class="logo-text">NayePankh<span class="logo-accent">.</span></span>
+      </a>
+      <p>Empowering Lives, Transforming Communities.</p>
+      <div class="social-icons">
+        <a href="#" class="social-icon">📸</a>
+        <a href="#" class="social-icon">📘</a>
+        <a href="#" class="social-icon">💼</a>
+        <a href="#" class="social-icon">▶️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="donate.html">Donate</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Projects</h4>
+      <ul>
+        <li><a href="projects.html">Project Vidya</a></li>
+        <li><a href="projects.html">Project Shakti</a></li>
+        <li><a href="projects.html">Project Annapurna</a></li>
+        <li><a href="projects.html">Project Jeev Raksha</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li>📧 contact@nayepankh.com</li>
+        <li>📞 +91-8318500748</li>
+      </ul>
+      <div class="newsletter">
+        <input type="email" placeholder="Your email" class="newsletter-input" />
+        <button class="newsletter-btn">Subscribe</button>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 NayePankh Foundation. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

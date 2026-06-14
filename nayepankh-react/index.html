@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NayePankh Foundation – Giving Wings To Hope</title>
+<link rel="icon" type="image/png" href="images/logo.png">
+<meta name="description" content="NayePankh Foundation is one of India's largest student-led NGOs working towards education, women empowerment, hunger relief, and community welfare." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">NP</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+</div>
+
+<!-- Scroll Progress -->
+<div id="scroll-progress"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-container">
+    <a href="index.html" class="nav-logo">
+  <img src="images/logo.png" alt="NayePankh Foundation Logo" class="logo-img">
+  <span class="logo-text">NayePankh<span class="logo-accent">.</span></span>
+</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="certificates.html">Certificates</a></li>
+      <li><a href="donate.html" class="nav-cta">Donate Now</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+
+  <!-- Background Video -->
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="images/ngo-hero.mp4" type="video/mp4">
+  </video>
+
+  <!-- Dark Overlay -->
+  <div class="video-overlay"></div>
+
+  <canvas id="particles-canvas"></canvas>
+  <div class="container hero-content">
+    <div class="hero-badge" data-aos="fade-down" data-aos-delay="200">
+      <span class="badge-dot"></span> India's Largest Student-Led NGO
+    </div>
+    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="300">
+      Giving Wings<br /><span class="gradient-text">To Hope</span>
+    </h1>
+    <p class="hero-sub" data-aos="fade-up" data-aos-delay="450">
+      NayePankh Foundation works towards education, women empowerment, hunger relief, and community welfare across 50+ cities in India.
+    </p>
+    <div class="hero-btns" data-aos="fade-up" data-aos-delay="600">
+      <a href="donate.html" class="btn btn-primary">Donate Now <span>→</span></a>
+      <a href="about.html" class="btn btn-ghost">Join Our Team</a>
+    </div>
+    <div class="hero-stats" data-aos="fade-up" data-aos-delay="750">
+      <div class="stat-item">
+        <span class="stat-num counter" data-target="200000">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Lives Impacted</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num counter" data-target="10000">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Volunteers</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num counter" data-target="50">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Cities Reached</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num counter" data-target="500">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Campaigns</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT TEASER -->
+<section class="section about-teaser">
+  <div class="container">
+    <div class="two-col">
+      <div class="col-text" data-aos="fade-right">
+        <span class="section-eyebrow">About NayePankh</span>
+        <h2 class="section-title">Badalte Bharat Ki <span class="gradient-text">Nayi Tasveer</span></h2>
+        <p class="body-text">Born in 2020 during India's toughest hours, NayePankh Foundation was founded by passionate students who refused to look away. Today, we are a registered NGO touching lives through education, health, hygiene, and hunger relief across India.</p>
+        <p class="body-text">Our work is driven by youth energy and guided by compassion — because we believe that every individual deserves dignity, opportunity, and hope.</p>
+        <a href="about.html" class="btn btn-outline">Our Story →</a>
+      </div>
+      <div class="col-cards" data-aos="fade-left">
+        <div class="glass-card mission-card">
+          <div class="card-icon">🎯</div>
+          <h3>Our Vision</h3>
+          <p>An inclusive society where no individual is deprived of basic human rights, resources, and opportunities.</p>
+        </div>
+        <div class="glass-card mission-card accent-card">
+          <div class="card-icon">💡</div>
+          <h3>Our Mission</h3>
+          <p>To empower underprivileged children, women, and marginalized communities through education, health, and livelihood support.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section class="section impact-section">
+  <div class="impact-bg"></div>
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-eyebrow">Our Impact</span>
+      <h2 class="section-title">Numbers That <span class="gradient-text">Matter</span></h2>
+    </div>
+    <div class="impact-grid">
+      <div class="impact-card" data-aos="zoom-in" data-aos-delay="100">
+        <div class="impact-icon">❤️</div>
+        <span class="impact-num counter" data-target="200000">0</span><span class="impact-plus">+</span>
+        <span class="impact-label">Lives Supported</span>
+      </div>
+      <div class="impact-card" data-aos="zoom-in" data-aos-delay="200">
+        <div class="impact-icon">🍱</div>
+        <span class="impact-num counter" data-target="50000">0</span><span class="impact-plus">+</span>
+        <span class="impact-label">Meals Distributed</span>
+      </div>
+      <div class="impact-card" data-aos="zoom-in" data-aos-delay="300">
+        <div class="impact-icon">👩</div>
+        <span class="impact-num counter" data-target="25000">0</span><span class="impact-plus">+</span>
+        <span class="impact-label">Women Supported</span>
+      </div>
+      <div class="impact-card" data-aos="zoom-in" data-aos-delay="400">
+        <div class="impact-icon">📚</div>
+        <span class="impact-num counter" data-target="10000">0</span><span class="impact-plus">+</span>
+        <span class="impact-label">Students Benefited</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section projects-section">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-eyebrow">Featured Projects</span>
+      <h2 class="section-title">What We <span class="gradient-text">Do</span></h2>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-icon">📖</div>
+        <h3>Project Vidya</h3>
+        <p>Education For All — Learning centers, educational kits, school enrollments, and scholarships for underprivileged children.</p>
+        <a href="projects.html" class="card-link">Learn More →</a>
+      </div>
+      <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-icon">🌸</div>
+        <h3>Project Shakti</h3>
+        <p>Women Hygiene & Empowerment — Menstrual awareness camps, free sanitary napkin distribution, and hygiene workshops.</p>
+        <a href="projects.html" class="card-link">Learn More →</a>
+      </div>
+      <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="project-icon">🍛</div>
+        <h3>Project Annapurna</h3>
+        <p>Hunger Relief — Food distribution drives, community kitchens, and nutrition support for families in need.</p>
+        <a href="projects.html" class="card-link">Learn More →</a>
+      </div>
+      <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="project-icon">🐾</div>
+        <h3>Project Jeev Raksha</h3>
+        <p>Animal Welfare — Feeding drives, medical assistance, and reflective collar campaigns for stray animals.</p>
+        <a href="projects.html" class="card-link">Learn More →</a>
+      </div>
+    </div>
+    <div class="center-btn" data-aos="fade-up">
+      <a href="projects.html" class="btn btn-primary">View All Projects →</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials-section">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-eyebrow">Testimonials</span>
+      <h2 class="section-title">Voices of <span class="gradient-text">Change</span></h2>
+    </div>
+    <div class="testimonials-slider" id="testimonialsSlider">
+      <div class="testimonial-track" id="testimonialTrack">
+        <div class="testimonial-card">
+          <div class="quote-icon">"</div>
+          <p>"NayePankh gave my daughter the chance to study. Today she's in school and I see a future for her. Thank you for everything."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">R</div>
+            <div><strong>Rekha Devi</strong><span>Mother, Lucknow</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="quote-icon">"</div>
+          <p>"Joining NayePankh as a volunteer changed me. I learned what it means to truly serve — this team is extraordinary."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div><strong>Arjun Singh</strong><span>Volunteer, Delhi</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="quote-icon">"</div>
+          <p>"The hygiene kits distributed by Project Shakti reached our village when no one else did. We are grateful beyond words."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">S</div>
+            <div><strong>Sunita Kumari</strong><span>Beneficiary, UP</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-controls">
+        <button class="slider-btn" id="prevBtn">←</button>
+        <div class="slider-dots" id="sliderDots"></div>
+        <button class="slider-btn" id="nextBtn">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section cta-section">
+  <div class="cta-bg"></div>
+  <div class="container">
+    <div class="cta-content" data-aos="zoom-in">
+      <h2>Every Donation Creates <span class="gradient-text">A New Beginning</span></h2>
+      <p>Your small contribution can feed a family, educate a child, or empower a woman. Be the reason someone smiles today.</p>
+      <div class="cta-btns">
+        <a href="donate.html" class="btn btn-primary btn-lg">Donate Now ❤️</a>
+        <a href="about.html" class="btn btn-ghost btn-lg">Become a Volunteer</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">🕊️</span>
+        <span class="logo-text">NayePankh<span class="logo-accent">.</span></span>
+      </a>
+      <p>Empowering Lives, Transforming Communities. Together We Can Create Change.</p>
+      <div class="social-icons">
+        <a href="#" aria-label="Instagram" class="social-icon">📸</a>
+        <a href="#" aria-label="Facebook" class="social-icon">📘</a>
+        <a href="#" aria-label="LinkedIn" class="social-icon">💼</a>
+        <a href="#" aria-label="YouTube" class="social-icon">▶️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="donate.html">Donate</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Projects</h4>
+      <ul>
+        <li><a href="projects.html">Project Vidya</a></li>
+        <li><a href="projects.html">Project Shakti</a></li>
+        <li><a href="projects.html">Project Annapurna</a></li>
+        <li><a href="projects.html">Project Jeev Raksha</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li>📧 contact@nayepankh.com</li>
+        <li>📞 +91-8318500748</li>
+        <li>📍 India</li>
+      </ul>
+      <div class="newsletter">
+        <input type="email" placeholder="Your email" class="newsletter-input" />
+        <button class="newsletter-btn">Subscribe</button>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 NayePankh Foundation. All Rights Reserved. | Powered by Youth, Driven by Compassion.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
